@@ -1,0 +1,5 @@
+Implemented the main application layout shell including:
+- Responsive Header component with navigation links
+- Layout wrapper component
+- Dashboard and History page placeholders
+- Basic state-based navigation in App.tsx
